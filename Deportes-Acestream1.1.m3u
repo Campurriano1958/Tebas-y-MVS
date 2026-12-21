@@ -164,8 +164,8 @@ acestream://574e7432eb6b80e541fd42759850dd8bc7b7fa28
 acestream://13eb534bb59f8e4d7a634df4a71469aceb260ad7
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" tvg-id="Movistar Plus+ HD" group-title="M+Deportes", M+ PLUS
 acestream://30b9909b14b1924798573cace9f41369e1a334c5
-EXTINF:-1 tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" tvg-id="Movistar Plus+ HD" group-title="M+Deportes", M+ PLUS
-cestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" tvg-id="Movistar Plus+ HD" group-title="M+Deportes", M+ PLUS💥
+http://127.0.0.1:6878/ace/getstream?infohash=7dc6e14f9302bd3c428ee2e21b65fc1615c23e8e
 EXTINF:-1 tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" tvg-id="Movistar Plus+ HD" group-title="M+Deportes", M+ PLUS
 cestream://b6ffbbc72a5b6b579faf79ebac229af7a25b933b
 EXTINF:-1 tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" tvg-id="Movistar Plus+ HD" group-title="M+Deportes", M+ PLUS
