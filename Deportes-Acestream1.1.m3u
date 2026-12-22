@@ -373,13 +373,7 @@ acestream://108aebe20efc826e56f3a1cb01117a124a6b89ad
 #EXTINF:-1 tvg-logo="  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz84rt4cqxAOfBf8eM7wXBZzDEVp6lkzLr7w&usqp=CAU " tvg-id="UFC"group-title="UFC", UFC
 acestream://96537527b2d5e858b2e6c863a00dec304254091d
 #EXTINF:-1 tvg-logo=" https://premiumvns.com/wp-content/uploads/2023/04/rallytv-wrc.png"group-title=" MOTOR", RALLY TV💥
-http://localhost:6878/ace/getstream?infohash=e0c14b0c6aa96988da11319f4c6377f886df6037
-#EXTINF:-1 tvg-logo=" https://premiumvns.com/wp-content/uploads/2023/04/rallytv-wrc.png"group-title=" MOTOR", RALLY TV
-acestream://8e96e35afd910d1a056dc7bf25139b8e2849b2ea
-#EXTINF:-1 tvg-logo=" https://premiumvns.com/wp-content/uploads/2023/04/rallytv-wrc.png"group-title=" MOTOR", RALLY TV
-acestream://651dd1e689a9a7d3b0695191dcf44b4d6e7541eb
-#EXTINF:-1 tvg-logo=" https://premiumvns.com/wp-content/uploads/2023/04/rallytv-wrc.png"group-title=" MOTOR", RALLY TV
-acestream://b6ca8e022947548af61d76660b6b6f799a778d31
+http://localhost:6878/ace/getstream?infohash=e0c14b0c6aa96988da11319f4c6377f886df6037
 #EXTINF:-1 tvg-logo=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmpf1ncKFvKVOEmGL5tIbyl0Bn0D7nNQ6aGtKvKAN3Ng&s "group-title=" MOTOR",MOTORVISION TV
 acestream://9c75e6ed0671eec6670cb2eabcc7d78267c7f404
 #EXTINF:-1 tvg-logo=" https://www.lyngsat.com/logo/tv/cc/canal-motor-tv-no.png"group-title=" MOTOR",MOTOR TV
