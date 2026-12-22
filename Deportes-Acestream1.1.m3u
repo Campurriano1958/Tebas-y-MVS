@@ -445,7 +445,7 @@ acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
 #EXTINF://1 tvg-logo=" https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es "tvg-id=" 1RFEF"group-title="1RFEF",1RFEF EVENTO
 acestream://8677d339ecddd75165c0015025f598b6215974cf
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpQOyOsJq7EbVhV6JR-lzeKx0ZYwY5lI9iAQ&usqp=CAU" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", Eurosport1
-acestream://8522af51ae7189b12effabbb448dcb707195ce1a
+http://127.0.0.1:6878/ace/getstream?infohash=cd3d009f0a3218fd692d7508f366f0406c8050ae
 #EXTINF:-1 tvg-logo=" https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_2_%28II%29.svg/revision/latest/scale-to-width-down/250?cb=20210809153622" tvg-id="Eurosport 2 HD" group-title="EUROSPORT",EUROSPORT 2
 http://127.0.0.1:6878/ace/getstream?infohash=de9ba79c76473164dab046c042f2ef01ce0f2cd5
 EXTINF:-1tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" tvg-id="M+ Liga de Campeones HD" group-title="LIGA DE CAMPEONES",ML.CAMPEONES
