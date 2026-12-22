@@ -441,7 +441,8 @@ acestream://8677d339ecddd75165c0015025f598b6215974cf
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpQOyOsJq7EbVhV6JR-lzeKx0ZYwY5lI9iAQ&usqp=CAU" tvg-id="Eurosport 1 HD" group-title="EUROSPORT", Eurosport1
 http://127.0.0.1:6878/ace/getstream?infohash=cd3d009f0a3218fd692d7508f366f0406c8050ae
 #EXTINF:-1 tvg-logo=" https://static.wikia.nocookie.net/logopedia/images/d/da/Eurosport_2_%28II%29.svg/revision/latest/scale-to-width-down/250?cb=20210809153622" tvg-id="Eurosport 2 HD" group-title="EUROSPORT",EUROSPORT 2
-http://127.0.0.1:6878/ace/getstream?infohash=de9ba79c76473164dab046c042f2ef01ce0f2cd5
+http://127.0.0.1:6878/ace/getstream?infohash=de9ba79c76473164dab046c042f2ef01ce0f2cd5
+
 EXTINF:-1tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" tvg-id="M+ Liga de Campeones HD" group-title="LIGA DE CAMPEONES",ML.CAMPEONES
 cestream://a197b53a1bd96cf3622ac6199d4a11a07b6b6fb7
 EXTINF:-1tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" tvg-id="M+ Liga de Campeones HD" group-title="LIGA DE CAMPEONES",ML.CAMPEONES💥
@@ -549,7 +550,7 @@ http://127.0.0.1:6878/ace/getstream?id=3a7dc12a37229e29861b826f7935b2d7804b817b
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%208.png" tvg-id="M+ Liga de Campeones 8" group-title="LIGA DE CAMPEONES", ML.CAMPEONES 8
 acestream://3f08d07a38f94ccc149cd57c420f11f7a4db1d50
 EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%209.png" tvg-id="M+ Liga de Campeones 9" group-title="LIGA DE CAMPEONES", ML.CAMPEONES 9
-#EXTINF:-1 tvg-logo=" ="24 horas"tvg-id="24 horas"group-title="Generalistas", 24 horas💥
+#EXTINF:-1 tvg-logo=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDxHhZF5g2bTKFsIpaobBqzcRm-grOtl1b0w&s24 horas"tvg-id="24 horas"group-title="Generalistas", 24 horas💥
 http://localhost:6878/ace/getstream?infohash=69fb291c6204b5c84b5696579a0c8a343829f1ff
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Vf2GT70/la1.png" tvg-id="La 1 HD" group-title="Generalistas", LA 1 
 acestream://9c079e1bbd01814c107e89187b8c24ba0ac306dd
